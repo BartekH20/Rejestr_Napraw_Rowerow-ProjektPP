@@ -30,4 +30,7 @@ typedef struct Wezel {
     struct Wezel *nastepny;
 } Wezel;
 
+void dodaj_zlecenie(Wezel **lista);
+void wyswietl_zlecenia(Wezel *lista);
+
 #endif
